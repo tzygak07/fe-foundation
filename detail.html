@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website - Halaman Detail</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">MyWebsite</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Halaman Utama</a></li>
+                <li><a href="detail.html" class="nav-link active">Halaman Detail</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="detail-section">
+            <div class="container">
+                <button class="btn-back" onclick="history.back()">← Kembali</button>
+                
+                <article class="detail-content" id="detailContainer">
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 MyWebsite. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="detail.js"></script>
+</body>
+</html>
